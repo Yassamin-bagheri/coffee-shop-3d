@@ -1,0 +1,3 @@
+# Local pipeline scratch: extracted frames, screenshots, logs, test tooling.
+work/
+node_modules/
